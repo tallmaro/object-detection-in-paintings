@@ -1,0 +1,10 @@
+# Core
+ultralytics>=8.0        # YOLOv8 training + inference
+opencv-python>=4.8      # image I/O and drawing
+pillow>=10.0            # image handling
+numpy>=1.24
+
+# Data prep / EDA
+scikit-learn>=1.3       # train/test split
+matplotlib>=3.7         # plots and feature-map visualizations
+pyyaml>=6.0             # YOLO dataset config
